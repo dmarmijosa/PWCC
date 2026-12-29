@@ -14,11 +14,12 @@ export class DataService {
   private readonly donationsSignal = signal<Donacion[]>([]);
 
   private readonly defaultDatosBancarios: DatosBancarios = {
-    banco: 'Banco Pichincha',
-    cuenta: 'Corriente',
-    numero: '2100XXXXXX',
-    titular: 'Fund. Confraternidad Carcelaria',
-    ruc: '179XXXXXXX001',
+    banco: 'Produbanco',
+    cuenta: 'Ahorros',
+    numero: '12125118266',
+    swift: 'PRODECEQ',
+    titular: 'Fundación Confraternidad Carcelaria',
+    ruc: '1191795399001',
     email: 'donaciones@confraternidad.org.ec'
   };
 
@@ -159,6 +160,7 @@ export class DataService {
             banco: data.banco,
             cuenta: data.cuenta,
             numero: data.numero,
+            swift: data.swift || this.defaultDatosBancarios.swift,
             titular: data.titular,
             ruc: data.ruc,
             email: data.email || 'donaciones@confraternidad.org.ec'
@@ -250,6 +252,7 @@ export class DataService {
       banco: datos.banco,
       cuenta: datos.cuenta,
       numero: datos.numero,
+      swift: datos.swift,
       titular: datos.titular,
       ruc: datos.ruc,
       email: datos.email

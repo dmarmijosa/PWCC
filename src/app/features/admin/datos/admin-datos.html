@@ -202,6 +202,7 @@
           <div class="flex justify-between py-2.5"><span class="text-secondary font-medium">Banco:</span><span class="text-on-surface font-semibold">{{ datosBancarios().banco }}</span></div>
           <div class="flex justify-between py-2.5"><span class="text-secondary font-medium">Cuenta:</span><span class="text-on-surface font-semibold">{{ datosBancarios().cuenta }}</span></div>
           <div class="flex justify-between py-2.5"><span class="text-secondary font-medium">Número:</span><span class="text-on-surface font-semibold">{{ datosBancarios().numero }}</span></div>
+          <div class="flex justify-between py-2.5"><span class="text-secondary font-medium">Código SWIFT/BIC:</span><span class="text-on-surface font-semibold">{{ datosBancarios().swift }}</span></div>
           <div class="flex justify-between py-2.5"><span class="text-secondary font-medium">Titular:</span><span class="text-on-surface font-semibold">{{ datosBancarios().titular }}</span></div>
           <div class="flex justify-between py-2.5"><span class="text-secondary font-medium">RUC:</span><span class="text-on-surface font-semibold">{{ datosBancarios().ruc }}</span></div>
           <div class="flex justify-between py-2.5"><span class="text-secondary font-medium">Email Donaciones:</span><span class="text-on-surface font-semibold">{{ datosBancarios().email }}</span></div>
@@ -372,6 +373,20 @@
               required>
             @if (bankForm.get('numero')?.touched && bankForm.get('numero')?.invalid) {
               <span class="text-xs text-error block">El número de cuenta es requerido.</span>
+            }
+          </div>
+
+          <!-- Código SWIFT/BIC -->
+          <div class="space-y-1">
+            <label class="block font-label-md text-label-md text-on-surface" for="b_swift">Código SWIFT/BIC</label>
+            <input 
+              formControlName="swift"
+              class="w-full border border-outline-variant rounded-lg p-3 font-body-md text-body-md bg-surface-container-lowest focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" 
+              id="b_swift" 
+              placeholder="Ej. PRODECEQ" 
+              required>
+            @if (bankForm.get('swift')?.touched && bankForm.get('swift')?.invalid) {
+              <span class="text-xs text-error block">El código SWIFT/BIC es requerido.</span>
             }
           </div>
 

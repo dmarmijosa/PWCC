@@ -8,7 +8,7 @@
           "Acordaos de los presos, como si estuvierais <span class="text-primary-container">presos juntamente con ellos</span>."
         </h1>
         <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
-          Hebreos 13:3. Llevamos un mensaje de restauración, dignidad y esperanza a los centros penitenciarios del Ecuador, trabajando incansablemente por la reintegración social y espiritual.
+          Hebreos 13:3. Llevamos un mensaje de restauración, dignidad y esperanza a los Centros Penitenciarios del Ecuador, trabajando incansablemente por la reintegración social y espiritual.
         </p>
         <div class="flex flex-wrap gap-4 mt-4">
           <a routerLink="/" fragment="voluntariado" class="px-8 py-3 bg-primary-container text-on-primary-container font-label-md text-label-md rounded shadow-sm hover:brightness-90 transition-all text-center font-semibold">
@@ -311,6 +311,7 @@
           <div class="flex justify-between text-sm"><span class="text-secondary">Banco:</span><span class="font-bold">{{ dataService.datosBancarios().banco }}</span></div>
           <div class="flex justify-between text-sm"><span class="text-secondary">Cuenta:</span><span class="font-bold">{{ dataService.datosBancarios().cuenta }}</span></div>
           <div class="flex justify-between text-sm"><span class="text-secondary">Número:</span><span class="font-bold">{{ dataService.datosBancarios().numero }}</span></div>
+          <div class="flex justify-between text-sm"><span class="text-secondary">Código SWIFT/BIC:</span><span class="font-bold">{{ dataService.datosBancarios().swift }}</span></div>
           <div class="flex justify-between text-sm"><span class="text-secondary">Titular:</span><span class="font-bold">{{ dataService.datosBancarios().titular }}</span></div>
           <div class="flex justify-between text-sm"><span class="text-secondary">RUC:</span><span class="font-bold">{{ dataService.datosBancarios().ruc }}</span></div>
         </div>

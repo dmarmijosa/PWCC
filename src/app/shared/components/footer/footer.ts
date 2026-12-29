@@ -13,7 +13,7 @@ import { AuthService } from '../../../core/auth/auth.service';
         </h3>
         <p class="max-w-2xl mx-auto text-on-primary/80 mb-8 text-sm">
           Institución con Personería Jurídica trabajando por la dignidad y restauración integral en el sistema penitenciario ecuatoriano.
-          <br>RUC: 179XXXXXXX001
+          <br>RUC: 1191795399001
         </p>
         <div class="flex justify-center gap-6 mb-8 text-on-primary/70 font-label-md text-sm flex-wrap">
           <a href="#" class="hover:text-on-primary transition-colors">Privacidad</a>

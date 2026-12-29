@@ -33,6 +33,7 @@ export class AdminDatosComponent {
     banco: ['', [Validators.required]],
     cuenta: ['', [Validators.required]],
     numero: ['', [Validators.required]],
+    swift: ['', [Validators.required]],
     titular: ['', [Validators.required]],
     ruc: ['', [Validators.required]],
     email: ['', [Validators.required, Validators.email]]
@@ -116,6 +117,7 @@ export class AdminDatosComponent {
         banco: val.banco || '',
         cuenta: val.cuenta || '',
         numero: val.numero || '',
+        swift: val.swift || '',
         titular: val.titular || '',
         ruc: val.ruc || '',
         email: val.email || ''

@@ -32,6 +32,7 @@ export interface DatosBancarios {
   banco: string;
   cuenta: string;
   numero: string;
+  swift: string;
   titular: string;
   ruc: string;
   email: string;
